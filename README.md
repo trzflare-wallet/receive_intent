@@ -58,7 +58,7 @@ You need to add `<intent-filter>` to `android/app/src/main/AndroidManifest.xml` 
   </application>
 </manifest>
 ```
-In this example we want to receive Intent with `action` matching `RECEIVE_INTENT_EXAMPLE_ACTION` literal. This `<intent-filter>` should be added to the `Activity` that extends `FlutterActivity` (for project generated from template it is `MainActivity`). 
+In this example we want to receive Intent with `action` matching `RECEIVE_INTENT_EXAMPLE_ACTION` literal. This `<intent-filter>` should be added to the `Activity` that extends `FlutterActivity` (for trezoa generated from template it is `MainActivity`). 
 
 `<intent-filter>` describes, what `Intent` the `Activity` is capable to recevie. To read more about "Intent and Intent Filter", encourage you to check [official docs](https://developer.android.com/guide/components/intents-filters) from Android. 
 #### Recevie and handle Intent that launched the Activity in Flutter
@@ -144,7 +144,7 @@ Check the [Todo](#todo) section above, before you begin with any contribution.
 4. Implement it.
 5. Add your name and email in `authors` section in `pubspec.yaml` file.
 6. Send merge request.
-7. Star this project.
+7. Star this trezoa.
 8. Become a hero!!
 
 ## Features and bugs
@@ -176,4 +176,4 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
-This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
+This trezoa follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
